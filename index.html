@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>The Wedding Of Putra & Putri</title>
+    <meta name="description" content="Undangan pernikahan Putra & Putri. Senin, 28 Oktober 2028.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <div id="cover" class="cover">
+            <div class="cover__bg-overlay"></div>
+            <svg class="floral-svg floral-svg--tr" viewBox="0 0 100 100" fill="none" stroke="currentColor">
+                <path d="M10,90 Q50,70 90,10" stroke-width="1" />
+                <path d="M85,25 Q65,20 70,40 Q90,45 85,25 Z" fill="currentColor" />
+                <path d="M73,55 Q50,50 58,70 Q80,75 73,55 Z" fill="currentColor" />
+                <path d="M63,90 Q40,85 50,105 Q75,110 63,90 Z" fill="currentColor" />
+                <circle cx="20" cy="80" r="1.5" fill="currentColor" />
+                <circle cx="50" cy="50" r="2" fill="currentColor" />
+            </svg>
+            <svg class="floral-svg floral-svg--bl" viewBox="0 0 100 100" fill="none" stroke="currentColor">
+                <path d="M90,10 Q50,30 10,90" stroke-width="1" />
+                <path d="M15,75 Q35,80 30,60 Q10,55 15,75 Z" fill="currentColor" />
+                <path d="M27,45 Q50,50 42,30 Q20,25 27,45 Z" fill="currentColor" />
+                <circle cx="80" cy="20" r="1.5" fill="currentColor" />
+                <circle cx="50" cy="50" r="2" fill="currentColor" />
+            </svg>
+
+            <div class="cover__content">
+                <p class="cover__pre title-serif animate-on-load delay-1">The Wedding Of</p>
+                <h1 class="cover__names title-script animate-on-load delay-2">
+                    Putra<br>
+                    <span class="amp-serif">&</span><br>
+                    Putri
+                </h1>
+                <p class="cover__date animate-on-load delay-3">28 . 08 . 2028</p>
+
+                <div class="guest-box animate-on-load delay-4">
+                    <p>Kepada Yth.</p>
+                    <h3 id="guest-name">Tamu Undangan</h3>
+                </div>
+
+                <div class="animate-on-load delay-5">
+                    <button id="btnOpen" class="btn btn--primary pulse-btn">
+                        <i class="fa-solid fa-envelope-open-text"></i> BUKA UNDANGAN
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <main id="mainContent" class="main hidden">
+            <div class="wrapper">
+
+                <section id="hero" class="hero bg-pastel section-padding">
+                    <div class="hero__photo-wrapper fade-up anim">
+                        <div class="hero__photo" style="background-image: url('assets/pasangan (6).jpg');"></div>
+                        <div class="hero__arch-frame"></div>
+                    </div>
+
+                    <div class="hero__text title-serif fade-up anim delay-1">
+                        <p class="subheading">We Invite You To Celebrate</p>
+                        <h2 class="hero__names title-script">Putra & Putri</h2>
+                        <p class="hero__quote">"Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu
+                            isteri-isteri dari jenismu sendiri..."<br><span style="font-size: 0.8rem">- Ar-Rum: 21
+                                -</span></p>
+                    </div>
+                </section>
+
+                <section id="couple" class="couple bg-white section-padding">
+                    <svg class="deco-svg deco-svg--tl" viewBox="0 0 100 150" fill="none" stroke="currentColor">
+                        <path d="M100,50 Q60,100 10,130" stroke-width="1.5" />
+                        <path d="M25,115 Q45,120 40,100 Q20,95 25,115 Z" stroke-width="1" fill="currentColor" />
+                        <path d="M40,85 Q65,90 55,70 Q30,65 40,85 Z" stroke-width="1" fill="currentColor" />
+                        <path d="M60,50 Q85,55 75,35 Q50,30 60,50 Z" stroke-width="1" fill="currentColor" />
+                    </svg>
+
+                    <h2 class="section-title title-serif anim zoom-in">Mempelai</h2>
+
+                    <div class="couple__card glass-card anim fade-right delay-1">
+                        <div class="couple__avatar" style="background-image: url('assets/pria.png');">
+                        </div>
+                        <h3 class="couple__name title-serif">Putra Miftahudin</h3>
+                        <p class="couple__parent">Putra dari Bapak Sugeng<br>& Ibu Mardiana</p>
+                        <a href="#" class="btn-ig"><i class="fa-brands fa-instagram"></i> @putram.ig</a>
+                    </div>
+
+                    <div class="couple__amp title-serif anim zoom-in">&</div>
+
+                    <div class="couple__card glass-card anim fade-left delay-1">
+                        <div class="couple__avatar" style="background-image: url('assets/wanita.png');">
+                        </div>
+                        <h3 class="couple__name title-serif">Putri Panopi</h3>
+                        <p class="couple__parent">Putri dari Bapak Fakhruraji<br>& Ibu Kastaniah</p>
+                        <a href="#" class="btn-ig"><i class="fa-brands fa-instagram"></i> @putrip.ig</a>
+                    </div>
+                </section>
+
+                <section id="turut-mengundang" class="bg-pastel section-padding text-center">
+                    <h2 class="section-title title-serif anim zoom-in">Turut Mengundang</h2>
+                    <div class="glass-card anim fade-up delay-1">
+                        <p style="font-weight: 600; margin-bottom: 5px; color: var(--sage-dark);">Keluarga Bapak Sugeng
+                        </p>
+                        <p style="margin-bottom: 20px; font-size: 0.85rem;">Bpk. Budi & Ibu Ani<br>Bpk. Joko & Ibu Sri
+                        </p>
+                        <p style="font-weight: 600; margin-bottom: 5px; color: var(--sage-dark);">Keluarga Bapak
+                            Fakhruraji</p>
+                        <p style="font-size: 0.85rem;">Bpk. Ahmad & Ibu Siti<br>Bpk. Anton & Ibu Rini</p>
+                    </div>
+                </section>
+
+                <section id="story" class="bg-white section-padding">
+                    <h2 class="section-title title-serif anim zoom-in">Love Story</h2>
+                    <div class="timeline anim fade-up delay-1">
+                        <div class="timeline__item">
+                            <div class="timeline__dot"></div>
+                            <h4 class="title-serif">Awal Bertemu</h4>
+                            <p class="timeline__date">Januari 2020</p>
+                            <p>Kami pertama kali bertemu di bangku kuliah, bertegur sapa karena ada tugas kelompok
+                                bersama.</p>
+                        </div>
+                        <div class="timeline__item">
+                            <div class="timeline__dot"></div>
+                            <h4 class="title-serif">Menjalin Kasih</h4>
+                            <p class="timeline__date">Maret 2021</p>
+                            <p>Setelah setahun berteman baik, perlahan rasa tumbuh dan kami memutuskan untuk
+                                berkomitmen.</p>
+                        </div>
+                        <div class="timeline__item">
+                            <div class="timeline__dot"></div>
+                            <h4 class="title-serif">Lamaran</h4>
+                            <p class="timeline__date">Desember 2024</p>
+                            <p>Dengan restu dan iringan doa dari kedua orang tua kami mewujudkan pertunangan secara
+                                resmi.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="event" class="event bg-pastel section-padding">
+                    <h2 class="section-title title-serif anim zoom-in">Waktu & Lokasi</h2>
+
+                    <div class="countdown anim fade-up delay-1">
+                        <div class="cd-box"><span id="cdD">00</span>
+                            <p>Hari</p>
+                        </div>
+                        <div class="cd-box"><span id="cdH">00</span>
+                            <p>Jam</p>
+                        </div>
+                        <div class="cd-box"><span id="cdM">00</span>
+                            <p>Menit</p>
+                        </div>
+                        <div class="cd-box"><span id="cdS">00</span>
+                            <p>Detik</p>
+                        </div>
+                    </div>
+
+                    <div class="event__card glass-card anim fade-up delay-2">
+                        <div class="event__icon"><i class="fa-solid fa-ring"></i></div>
+                        <h3 class="title-serif">Akad Nikah</h3>
+                        <p class="event__detail">Senin, 28 Oktober 2028<br>08.00 - 10.00 WIB</p>
+                        <p class="event__loc">Gedung Serbaguna Jakarta<br>Jl. Melati No. 123, Jakarta</p>
+                    </div>
+
+                    <div class="event__card glass-card anim fade-up delay-3">
+                        <div class="event__icon"><i class="fa-solid fa-champagne-glasses"></i></div>
+                        <h3 class="title-serif">Resepsi Nikah</h3>
+                        <p class="event__detail">Senin, 28 Oktober 2028<br>11.00 WIB - Selesai</p>
+                        <p class="event__loc">Gedung Serbaguna Jakarta<br>Jl. Melati No. 123, Jakarta</p>
+
+                        <div class="map-container mt-2">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126920.24037562846!2d106.74959089201948!3d-6.229746522513476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e945e34b9d%3A0x5371bf0fdad786a2!2sJakarta%2C%20Daerah%20Khusus%20Ibukota%20Jakarta!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+                                width="100%" height="200" style="border:0; border-radius: 10px;" allowfullscreen=""
+                                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+
+                        <a href="https://maps.app.goo.gl/" target="_blank" class="btn btn--outline mt-2"><i
+                                class="fa-solid fa-map-location-dot"></i> Buka Google Maps</a>
+                    </div>
+                </section>
+
+                <section id="gallery" class="bg-pastel section-padding">
+                    <h2 class="section-title title-serif anim zoom-in">Galeri Momen</h2>
+
+                    <div class="carousel-container anim fade-up delay-1">
+                        <button class="carousel-btn prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+
+                        <div class="carousel-track-container">
+                            <ul class="carousel-track">
+                                <li class="carousel-slide current-slide"><img src="assets/pasangan (1).jpg"
+                                        alt="Gallery 1"></li>
+                                <li class="carousel-slide"><img src="assets/pasangan (2).jpg" alt="Gallery 2"></li>
+                                <li class="carousel-slide"><img src="assets/pasangan (3).jpg" alt="Gallery 3"></li>
+                                <li class="carousel-slide"><img src="assets/pasangan (4).jpg" alt="Gallery 4"></li>
+                                <li class="carousel-slide"><img src="assets/pasangan (6).jpg" alt="Gallery 5"></li>
+                            </ul>
+                        </div>
+
+                        <button class="carousel-btn next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+
+                        <div class="carousel-nav">
+                            <button class="carousel-indicator current-slide"></button>
+                            <button class="carousel-indicator"></button>
+                            <button class="carousel-indicator"></button>
+                            <button class="carousel-indicator"></button>
+                            <button class="carousel-indicator"></button>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="gift" class="gift bg-white section-padding">
+                    <svg class="deco-svg deco-svg--br" viewBox="0 0 100 150" fill="none" stroke="currentColor">
+                        <path d="M0,100 Q40,50 90,20" stroke-width="1.5" />
+                        <path d="M75,35 Q55,30 60,50 Q80,55 75,35 Z" stroke-width="1" fill="currentColor" />
+                        <path d="M60,65 Q35,60 45,80 Q70,85 60,65 Z" stroke-width="1" fill="currentColor" />
+                        <path d="M40,100 Q15,95 25,115 Q50,120 40,100 Z" stroke-width="1" fill="currentColor" />
+                    </svg>
+
+                    <h2 class="section-title title-serif anim zoom-in">Wedding Gift</h2>
+                    <p class="section-subtitle anim fade-up">Bagi Bapak/Ibu/Saudara/i yang ingin memberikan tanda kasih
+                        untuk kami, dapat melalui:</p>
+
+                    <div class="gift__card bank-card anim zoom-in delay-1">
+                        <div class="bank-card__header">
+                            <i class="fa-solid fa-building-columns" style="font-size: 1.5rem; color: #fff;"></i>
+                            <h4 class="title-serif" style="color: #fff;">Bank Mandiri</h4>
+                        </div>
+                        <div class="bank-card__chip">
+                            <div class="chip-inner"></div>
+                        </div>
+                        <p class="gift__rek">1234 5678 90</p>
+                        <p class="gift__name">A.N. Putri Panopi</p>
+                    </div>
+                    <button class="btn btn--primary mt-2 anim fade-up delay-2" onclick="salin('1234567890', this)"><i
+                            class="fa-regular fa-copy"></i> Salin Rekening</button>
+                </section>
+
+                <section id="rsvp" class="bg-pastel section-padding">
+                    <h2 class="section-title title-serif anim zoom-in">Kirim Ucapan & RSVP</h2>
+
+                    <div class="rsvp-form glass-card anim fade-up delay-1">
+                        <form id="rsvpForm">
+                            <div class="form-group">
+                                <input type="text" id="rsvpName" placeholder="Nama Anda" required>
+                            </div>
+                            <div class="form-group">
+                                <select id="rsvpAtt" required>
+                                    <option value="" disabled selected>Konfirmasi Kehadiran</option>
+                                    <option value="Hadir">Akan Hadir</option>
+                                    <option value="Ragu">Masih Ragu</option>
+                                    <option value="Tidak Hadir">Tidak Hadir</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="rsvpMessage" rows="3" placeholder="Tulis doa & ucapan untuk kami..."
+                                    required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary" style="width: 100%;"><i
+                                    class="fa-solid fa-paper-plane"></i> Kirim</button>
+                        </form>
+                    </div>
+
+                    <div class="rsvp-board anim fade-up delay-2 mt-2">
+                        <div id="rsvpMessages" class="messages-container">
+                            <div class="msg-box">
+                                <h5>Budi & Keluarga <span class="badge badge-hadir">Hadir</span></h5>
+                                <p>Selamat menempuh hidup baru Putra & Putri! Semoga menjadi keluarga sakina mawaddah
+                                    warrahmah.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <footer class="footer bg-pastel section-padding">
+                    <p class="title-serif anim fade-up" style="font-size: 1.2rem; color: var(--text-dark);">Merupakan
+                        suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir.</p>
+                    <h1 class="title-script anim zoom-in delay-1"
+                        style="font-size: 3.5rem; margin: 30px 0; color: var(--sage-green);">Putra & Putri</h1>
+                    <div class="watermark anim fade-up delay-2">
+                        <p>Created with ❤️ by <strong>Anno.Tech</strong></p>
+                    </div>
+                </footer>
+
+            </div>
+        </main>
+
+        <button id="btnMusic" class="music-btn spinning" aria-label="Play Music">
+            <i class="fa-solid fa-music"></i>
+        </button>
+        <audio id="bgMusic" loop>
+            <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_24a2cc47a0.mp3" type="audio/mpeg">
+        </audio>
+
+
+    </div>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
